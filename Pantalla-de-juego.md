@@ -1,4 +1,3 @@
-# Pantalla de juego
 En esta pantalla, la información que se aporta son:
 - El tiempo restante de la partida (arriba a la izquierda)
 - Puntos que llevas en la partida (arriba a la izquierda) 
